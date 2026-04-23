@@ -21,11 +21,11 @@ class Subtitle:
 
     @property
     def text(self) -> str:
-        return " ".join(self.lines)
+        pass
 
     @property
     def duration(self) -> int:
-        return time_to_millis(self.end) - time_to_millis(self.start)
+        pass
 
     def add_line(self, line: str):
         self.lines.append(line)

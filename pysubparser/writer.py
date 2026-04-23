@@ -10,12 +10,4 @@ WRITERS = {
 
 
 def write(subtitles: Iterable[Subtitle], path: str, subtitle_type: str = None):
-    if not subtitle_type:
-        subtitle_type = path[path.rfind(".") + 1 :]
-
-    writer = WRITERS.get(subtitle_type.lower())
-
-    if not writer:
-        raise InvalidSubtitleTypeError(subtitle_type, WRITERS.keys())
-
-    return writer(subtitles, path)
+    pass
